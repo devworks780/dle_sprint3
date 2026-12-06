@@ -1,6 +1,9 @@
 # Локальное виртуальное окружение
 .venv/
 
+dataset/
+data/
+
 # Системные файлы macOS
 .DS_Store
 **/.DS_Store
